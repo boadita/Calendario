@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda / Calendario de Eventos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="agenda">
+    <h1>📅 Agenda de Eventos</h1>
+
+    <div class="mes">
+      <button id="anterior">◀</button>
+      <h2 id="mesActual"></h2>
+      <button id="siguiente">▶</button>
+    </div>
+
+    <table id="calendario">
+      <thead>
+        <tr>
+          <th>Lun</th>
+          <th>Mar</th>
+          <th>Mié</th>
+          <th>Jue</th>
+          <th>Vie</th>
+          <th>Sáb</th>
+          <th>Dom</th>
+        </tr>
+      </thead>
+      <tbody id="diasCalendario"></tbody>
+    </table>
+
+    <form id="formEvento">
+      <input type="text" id="tituloEvento" placeholder="Título del evento" required>
+      <input type="date" id="fechaEvento" required>
+      <input type="text" id="descripcionEvento" placeholder="Descripción del evento">
+      <button type="submit">Agregar evento</button>
+    </form>
+
+    <div id="eventos">
+      <h3>📌 Eventos del mes</h3>
+      <div id="listaEventos"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
